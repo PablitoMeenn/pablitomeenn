@@ -1,16 +1,27 @@
-## Hi there 👋
+## ¡Hola, soy Meenn! 👋
 
-<!--
-**PablitoMeenn/pablitomeenn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Ing. en Telecomunicaciones, Conectividad y Datos
 
-Here are some ideas to get you started:
+![Telecomunicaciones](https://img.shields.io/badge/Telecomunicaciones-0A66C2?style=flat-square)
+![Conectividad](https://img.shields.io/badge/Conectividad-2E8B57?style=flat-square)
+![Datos](https://img.shields.io/badge/Datos-8A2BE2?style=flat-square)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Contacto
+
+![Discord](https://img.shields.io/badge/Discord-pablitomeenn-5865F2?style=for-the-badge&logo=discord&logoColor=white)
+[![Sitio web](https://img.shields.io/badge/Sitio%20web-melacorneta.cl-FF7139?style=for-the-badge&logo=firefoxbrowser&logoColor=white)](https://melacorneta.cl)
+[![Correo](https://img.shields.io/badge/Correo-meenn%40melacorneta.cl-D14836?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:meenn@melacorneta.cl)
+
+### Sobre mí
+
+- 🚀 Interesado en tecnología, redes y juegos.
+- 💡 Siempre aprendiendo y mejorando mis habilidades.
+
+![Tecnología](https://img.shields.io/badge/Tecnolog%C3%ADa-informational?style=flat-square)
+![Redes](https://img.shields.io/badge/Redes-informational?style=flat-square)
+![Juegos](https://img.shields.io/badge/Juegos-informational?style=flat-square)
+
+### Enlaces rápidos
+
+[![Estado del sitio](https://img.shields.io/website?url=https%3A%2F%2Fmelacorneta.cl&style=flat-square&label=melacorneta.cl&up_message=en%20l%C3%ADnea&down_message=ca%C3%ADdo)](https://melacorneta.cl)
+[![Seguidores en GitHub](https://img.shields.io/github/followers/PablitoMeenn?style=flat-square&logo=github&label=Seguidores)](https://github.com/PablitoMeenn)
